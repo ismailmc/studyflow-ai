@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Section 13 StudyFlow Visual Design System */
+    --background: 250 246 240;         /* #FAF6F0 cream canvas */
+    --foreground: 42 28 19;            /* #2A1C13 espresso ink */
+
+    --card: 255 253 249;               /* #FFFDF9 ivory */
+    --card-foreground: 42 28 19;       /* #2A1C13 espresso ink */
+
+    --popover: 255 253 249;            /* #FFFDF9 ivory */
+    --popover-foreground: 42 28 19;    /* #2A1C13 espresso ink */
+
+    --primary: 181 101 50;             /* #B56532 caramel accent */
+    --primary-foreground: 255 253 249; /* #FFFDF9 ivory */
+
+    --secondary: 243 236 225;          /* #F3ECE1 parchment */
+    --secondary-foreground: 61 40 26;  /* #3D281A dark roast */
+
+    --muted: 243 236 225;              /* #F3ECE1 parchment */
+    --muted-foreground: 107 83 68;     /* #6B5344 mocha */
+
+    --accent: 243 236 225;             /* #F3ECE1 parchment */
+    --accent-foreground: 42 28 19;     /* #2A1C13 espresso ink */
+
+    --destructive: 180 62 52;          /* #B43E34 warm crimson */
+    --destructive-foreground: 255 253 249;
+
+    --success: 74 107 80;              /* #4A6B50 olive sage */
+    --success-foreground: 255 253 249;
+    --success-surface: 241 245 240;    /* #F1F5F0 olive sage tint */
+
+    --sidebar: 243 236 225;            /* #F3ECE1 parchment */
+    --sidebar-foreground: 42 28 19;    /* #2A1C13 espresso ink */
+    --sidebar-border: 230 221 208;     /* #E6DDD0 sand */
+    --sidebar-accent: 234 224 209;
+
+    --border: 230 221 208;             /* #E6DDD0 sand */
+    --input: 230 221 208;              /* #E6DDD0 sand */
+    --ring: 181 101 50;                /* #B56532 caramel */
+
+    --radius: 0.75rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    @apply bg-background font-sans text-foreground selection:bg-caramel/20 selection:text-espresso;
+    background-color: #FAF6F0;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cfilter id='paper-grain'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0.35 0 0 0 0.16  0 0.30 0 0 0.11  0 0 0.24 0 0.07  0 0 0 0.032 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23paper-grain)'/%3E%3C/svg%3E");
+    background-repeat: repeat;
+  }
+}
+
+@layer utilities {
+  .bg-paper-texture {
+    background-color: #FAF6F0;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cfilter id='paper-grain'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0.35 0 0 0 0.16  0 0.30 0 0 0.11  0 0 0.24 0 0.07  0 0 0 0.032 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23paper-grain)'/%3E%3C/svg%3E");
+    background-repeat: repeat;
+  }
+}
+
+/* Subtle warm scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F3ECE1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D6C9B8;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B56532;
+}
